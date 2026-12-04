@@ -9,7 +9,7 @@
 }
 
 body{
-    background-color: #141515;
+    background-color: #141515d7;
 }
 
 main{
@@ -17,6 +17,26 @@ main{
     width: 100%;
     height: 100vh;
     overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(1100px, 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 canvas{
@@ -28,24 +48,6 @@ canvas{
     z-index: -1;
 }
 
-h1{
-   position: absolute; 
-   top: 50%;
-   left: 50%;
-   transform: translate(-50%, -50%);
-   -webkit-text-stroke: 2px rgba(253,255,253,0.8);
-   background-clip: text;
-   color: rgba(253,255,253,0.7);
-   font-family: "Inter", sans-serif;
-   font-weight: 400;
-   font-size: 4rem;
-   text-align: center;
-   line-height: 1.1;
-   letter-spacing: 1px;
-   text-shadow: 2px 2px rgba(253,255,253,0.4);
-   user-select: none;
-   z-index: 2; 
-}
 
 .circle-container > span{
     position: absolute;
@@ -77,4 +79,31 @@ background-color: red;
 
 .circle-container >span:nth-child(13n){
 background-color: purple;
+}
+
+.mine{
+    font-size: 3rem;
+    font-weight: 700;
+    display: flex;
+}
+
+.love{
+    font-size: 1.4rem;
+    font-weight: 400;
+    max-width: 620px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.main-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+   .main-img img{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
 }
