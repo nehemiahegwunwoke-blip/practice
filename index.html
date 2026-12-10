@@ -3,38 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#0b1014">
+    <meta name="description" content="Nehemiah Egwunwoke is a frontend developer building thoughtful, responsive web experiences.">
+    <title>Nehemiah Egwunwoke | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
-
 </head>
 <body>
+    <canvas id="animated-background" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Nehemiah Egwunwoke home">
+            <span class="brand-mark">N</span>
+            <span>Nehemiah<span class="brand-dot">.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a class="nav-cta" href="#work">What I do <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
+
     <main>
-    <div class="hero-content">
-        <div class="intro">
-            <span class="mine">My name is Nehemiah Egwunwoke</span>
-            <p class="love">
-                I'm a passionate frontend developer focused on building modern,
-                responsive, and user-friendly websites. I transform ideas into
-                beautiful digital experiences using HTML, CSS, JavaScript, and modern
-                web technologies. My goal is to create websites that not only look great
-                but also deliver a seamless user experience.
-            </p>
-        </div>
+        <section class="hero section-shell" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> FRONTEND DEVELOPER</p>
+                <h1>Hi, I’m Nehemiah.<br>I build <span>for the web.</span></h1>
+                <p class="hero-description">
+                    I turn ideas into modern, responsive digital experiences—bringing thoughtful design and dependable code together.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#work">Explore what I do <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-note">
+                    <span class="availability-dot"></span>
+                    <span>Curious by nature. Thoughtful by design.</span>
+                </div>
+            </div>
 
-        <div class="main-img">
-            <img src="asset/WhatsApp Image 2026-12-04 at 02.46.56 (1).jpeg" alt="Nehemiah Egwunwoke">
-        </div>
-    </div>
-   
-<canvas id="animated-background"></canvas>
+            <div class="portrait-wrap reveal">
+                <div class="portrait-glow"></div>
+                <div class="portrait-frame">
+                    <img src="asset/WhatsApp Image 2026-12-04 at 02.46.56 (1).jpeg" alt="Portrait of Nehemiah Egwunwoke">
+                </div>
+                <div class="portrait-caption">
+                    <span class="caption-icon" aria-hidden="true">✳</span>
+                    <span>Making the web<br><strong>feel a little better.</strong></span>
+                </div>
+                <span class="portrait-index" aria-hidden="true">01 / 03</span>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO DISCOVER</a>
+        </section>
 
-<div class="circle-container">
-    <span>
+        <section class="about section-shell section-spacing" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> A BIT ABOUT ME</p>
+                <h2>Good web experiences<br>start with <span>good thinking.</span></h2>
+            </div>
+            <div class="about-content reveal">
+                <p class="about-lead">I’m a frontend developer who cares about how a website works just as much as how it looks.</p>
+                <div class="about-detail">
+                    <p>I enjoy taking an idea from its first sketch to a polished, working interface. My focus is on clear layouts, responsive design, and the small details that make a product feel intuitive.</p>
+                    <p>With HTML, CSS, and JavaScript, I build accessible experiences that feel at home on every screen—and make the web a little easier to use.</p>
+                </div>
+            </div>
+        </section>
 
-    </span>
-</div>
-</main>
+        <section class="work section-shell section-spacing" id="work">
+            <div class="section-heading section-heading-row reveal">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-line"></span> WHAT I BRING</p>
+                    <h2>Thoughtful work.<br><span>From start to finish.</span></h2>
+                </div>
+                <p class="section-aside">A few principles I bring to every project.</p>
+            </div>
+            <div class="work-grid">
+                <article class="work-card reveal">
+                    <span class="card-number">01</span>
+                    <span class="card-icon" aria-hidden="true">⌘</span>
+                    <h3>Responsive by default</h3>
+                    <p>Layouts that adapt naturally to mobile, tablet, and desktop—without compromising clarity or comfort.</p>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="work-card reveal">
+                    <span class="card-number">02</span>
+                    <span class="card-icon" aria-hidden="true">✳</span>
+                    <h3>Simple, thoughtful UI</h3>
+                    <p>Clean visual hierarchy and purposeful interactions that help people find their way around.</p>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="work-card reveal">
+                    <span class="card-number">03</span>
+                    <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
+                    <h3>Careful frontend craft</h3>
+                    <p>Well-structured HTML, considered CSS, and JavaScript that makes every interaction count.</p>
+                    <span class="card-arrow" aria-hidden="true">↗</span>
+                </article>
+            </div>
+        </section>
 
+        <section class="skills section-shell section-spacing" id="skills">
+            <div class="skills-copy reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> MY TOOLKIT</p>
+                <h2>The tools to turn<br><span>ideas into interfaces.</span></h2>
+                <p>I keep learning, refining my process, and choosing the right tool for the job.</p>
+            </div>
+            <div class="skills-list reveal" aria-label="Skills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive design</span>
+                <span>Accessibility</span>
+                <span>UI &amp; UX fundamentals</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+        <a class="brand" href="#home">
+            <span class="brand-mark">N</span>
+            <span>Nehemiah<span class="brand-dot">.</span></span>
+        </a>
+        <p>Designed with care. Built for the web.</p>
+        <a class="back-to-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
 
     <script src="index.js"></script>
 </body>
