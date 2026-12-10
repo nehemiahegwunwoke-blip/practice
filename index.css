@@ -23,7 +23,6 @@ html {
 }
 
 body {
-    min-width: 320px;
     margin: 0;
     overflow-x: hidden;
     background: var(--background);
@@ -622,20 +621,7 @@ h3 {
     }
 }
 
-@media (max-width: 640px) {
-    html {
-        scroll-padding-top: 74px;
-    }
-
-    .site-header,
-    .section-shell {
-        width: calc(100% - 40px);
-    }
-
-    .site-header {
-        height: 72px;
-    }
-
+@media (max-width: 760px) {
     .menu-toggle {
         width: 42px;
         height: 42px;
@@ -695,6 +681,63 @@ h3 {
     .navigation .nav-cta {
         margin-top: 4px;
         border-color: rgba(200, 241, 105, 0.24);
+    }
+
+    .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-top: 60px;
+        padding-bottom: 82px;
+    }
+
+    .hero-copy {
+        max-width: 620px;
+        padding-bottom: 0;
+    }
+
+    .portrait-wrap {
+        width: min(75%, 340px);
+        justify-self: center;
+        margin-top: 22px;
+    }
+
+    .about,
+    .skills {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .about-content {
+        padding-top: 0;
+    }
+
+    .work-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skills {
+        gap: 30px;
+    }
+
+    .section-spacing {
+        padding-top: 88px;
+        padding-bottom: 88px;
+    }
+}
+
+@media (max-width: 640px) {
+    html {
+        scroll-padding-top: 74px;
+    }
+
+    .site-header,
+    .section-shell {
+        width: calc(100% - 40px);
+    }
+
+    .site-header {
+        height: 72px;
     }
 
     .hero {
